@@ -1,25 +1,25 @@
 class Hemlock < Formula
   desc "A suite of Rex terminal features in one binary, starting with a prompt library popup"
   homepage "https://github.com/SurajAdsul/hemlock-rex"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/SurajAdsul/hemlock-rex/releases/download/v0.1.0/hemlock-rex-aarch64-apple-darwin.tar.xz"
-      sha256 "ee46cd14fb78c88653b6fad849102e37a532e0f46655ac50d8eda8e736d7960b"
+      url "https://github.com/SurajAdsul/hemlock-rex/releases/download/v0.1.1/hemlock-rex-aarch64-apple-darwin.tar.xz"
+      sha256 "acf43b8eb097e776b8477ee6371d1f8522f22be5469beab13359f731f072f81b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SurajAdsul/hemlock-rex/releases/download/v0.1.0/hemlock-rex-x86_64-apple-darwin.tar.xz"
-      sha256 "5e634f231ca0c2c9d667eb9df4c95adfe808b8dbff57f7b352bb716ae137706a"
+      url "https://github.com/SurajAdsul/hemlock-rex/releases/download/v0.1.1/hemlock-rex-x86_64-apple-darwin.tar.xz"
+      sha256 "0c9a40fd2954117e1155fc7af649cbffbb494cfce02e64510784e389646ba250"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/SurajAdsul/hemlock-rex/releases/download/v0.1.0/hemlock-rex-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "87b8b0049abc353b61cb606b26bc3deaf29e6c3bc4176f457ebe188f444eea8c"
+      url "https://github.com/SurajAdsul/hemlock-rex/releases/download/v0.1.1/hemlock-rex-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c5d7db7a63fc63bdeede5cf71effb32ea27dbbe814432810d061b1bde68d1841"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SurajAdsul/hemlock-rex/releases/download/v0.1.0/hemlock-rex-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "7cca0d302134dc384e4c08ca2c107120adbc42c862c5d7185ad97035ac149379"
+      url "https://github.com/SurajAdsul/hemlock-rex/releases/download/v0.1.1/hemlock-rex-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1ee158a499bc60517751266d71e81dc58201549a722985e3b7a4b3b8a04682d6"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
